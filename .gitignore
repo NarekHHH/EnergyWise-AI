@@ -1,2 +1,15 @@
-
+# PyCharm
 .idea/
+
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Temporary files
+data/temp/
+
+# Cleaned datasets
+data/cleaned/
